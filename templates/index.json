@@ -40,7 +40,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<p>SWARAJ BLACK FRIDAY SALE<br/>27th - 30th November</p>",
+            "text": "<p>Official Swaraj Merch</p>",
             "width": "fit-content",
             "max_width": "narrow",
             "alignment": "left",
@@ -66,7 +66,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<p>20% OFF ALL T-SHIRT DESIGNS</p>",
+            "text": "<p>Streetwear from London's legendary Asian Underground club night. Printed to order and shipped from the UK.</p>",
             "width": "fit-content",
             "max_width": "narrow",
             "alignment": "left",
@@ -91,12 +91,11 @@
         "button_zwMEk4": {
           "type": "button",
           "name": "t:names.button",
-          "disabled": true,
           "settings": {
-            "label": "Buy Tickets",
-            "link": "https://ra.co/events/2541859",
+            "label": "Shop Now",
+            "link": "shopify://collections/frontpage",
             "open_in_new_tab": true,
-            "style_class": "button-custom",
+            "style_class": "button",
             "custom_button_background": "rgba(0,0,0,0)",
             "custom_button_text": "{{ settings.color_palette.color13 }}",
             "custom_button_border": "{{ settings.color_palette.color13 }}",
